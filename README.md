@@ -170,3 +170,5 @@ FAIL lines in the log with 550
 Tested on a Speedio S700X1 with a CNC-C00 control. Other Brother
 controls with FTP may work but haven't been tested. Use at your own
 risk, and keep backups of your programs.
+
+You are welcome to use this software freely for your personal or business purposes. However, sharing, copying for others, reselling, or redistributing this software in any form without prior written authorization is strictly prohibited.
